@@ -1,0 +1,34 @@
+body {
+    font-family: 'Ubuntu', 'Nata Sans', Arial, sans-serif;
+    background: #f7f3ef;
+    margin: 0;
+    color: #222;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 40px;
+    background: #f7f3ef;
+}
+.logo {
+    margin-right: 32px;
+}
+.header-links {
+    display: flex;
+    gap: 16px;
+}
+.header-links .nav-btn {
+    background: #d2b48c;
+    color: #222;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.header-links .nav-btn:hover {
+    background: #c2a178;
+}
